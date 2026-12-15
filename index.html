@@ -41,6 +41,7 @@ main{display:grid;grid-template-columns:320px minmax(0,1fr);gap:28px;padding-blo
 #bar{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--cream);padding-block:8px 12px}
 #bar button{min-height:46px;padding:0 18px;border-radius:6px;border:1px solid var(--dark);background:#fff}
 #bar .go{background:var(--dark);color:#fff;font-weight:600}
+#bar .ic{width:17px;height:17px;margin-right:6px;vertical-align:-3px;fill:none;stroke:var(--gold);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 #bar select{width:auto;height:46px;margin:0}
 #bar button:disabled{opacity:.5}
 #tip{margin:0 0 12px;font-size:14px;color:var(--gray)}
@@ -77,7 +78,7 @@ footer{background:var(--dark);color:#ddd3c6;padding-block:22px;font-size:14px}fo
 <main>
 <section aria-label="샘플 목록"><div id="kinds"></div><div id="list"></div></section>
 <section aria-label="미리보기">
-<div id="bar"><button class="go" id="pdf">PDF 받기</button><button class="go" id="doc">워드 받기</button><button id="copy">글 복사</button>
+<div id="bar"><button class="go" id="pdf"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>PDF 받기</button><button class="go" id="doc"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>워드 받기</button><button id="copy">📋 글 복사</button>
 <select id="size" aria-label="글자 크기"><option value="10">글자 작게</option><option value="12">글자 보통</option><option value="15">글자 크게</option><option value="19">글자 아주 크게</option></select><button id="undo" hidden>원문으로</button></div>
 <p id="tip"></p>
 <article id="paper"><h2 id="h"></h2><div id="text" role="textbox" aria-multiline="true" aria-label="본문 편집" spellcheck="false"></div><div id="foot" role="textbox" aria-label="날짜와 이름 편집" spellcheck="false"></div></article>
